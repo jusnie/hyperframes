@@ -133,6 +133,7 @@ packages/studio/data/
 !.claude/skills/oversized-cursor
 
 .agents/*
+!.agents/environment.json
 !.agents/skills
 .agents/skills/*
 !.agents/skills/README.md
